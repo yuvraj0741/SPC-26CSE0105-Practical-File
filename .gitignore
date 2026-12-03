@@ -1,0 +1,23 @@
+# Word documents
+*.docx
+
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# Python artifacts and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary Python scripts
+tmp_*.py
+extract*.py
+verify*.py
+
+# OS metadata
+.DS_Store
+Thumbs.db
